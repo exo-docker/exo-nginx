@@ -51,7 +51,7 @@ The following modules are included and activated in this build:
 ### Static Third-Party Modules
 
 - `ngx_security_headers`: Enforces security-related headers.
-- `nginx-auth-ldap` (`hbenali/nginx-auth-ldap` v2.1.0): LDAP authentication with stateless (default) or pooled connections, LDAP attributes and custom headers injected into the response. Built with a static, TLS-less libldap; LDAPS goes through nginx's own OpenSSL.
+- `nginx-auth-ldap` (`hbenali/nginx-auth-ldap` v2.1.1): LDAP authentication with stateless (default) or pooled connections, LDAP attributes and custom headers injected into the response. Built with a static, TLS-less libldap; LDAPS goes through nginx's own OpenSSL.
 
 ### Stream Modules
 

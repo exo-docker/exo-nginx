@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM alpine:3.24 AS build
+FROM alpine:3.25 AS build
 
 ARG NGX_MAINLINE_VER=1.30.9
 ARG MODSEC_VER=v3.0.17

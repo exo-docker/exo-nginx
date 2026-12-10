@@ -169,7 +169,7 @@ RUN cd /src/nginx \
     && strip -s /usr/lib/nginx/modules/*.so
 
 
-FROM python:alpine3.24
+FROM python:alpine3.25
 
 COPY --from=build /etc/nginx /etc/nginx
 COPY --from=build /usr/sbin/nginx /usr/sbin/nginx
